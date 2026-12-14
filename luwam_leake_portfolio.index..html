@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Luwam Leake — Software Developer portfolio and selected projects.">
+  <title>Luwam Leake | Software Developer</title>
+  <style>
+    :root{--green:#174c3c;--gold:#d9a441;--ivory:#faf8f2;--ink:#202824;--muted:#66716b;--line:#e5e7e2;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-weight:800;letter-spacing:.06em;color:var(--green);text-decoration:none}.navlinks{display:flex;gap:24px}.navlinks a{text-decoration:none;color:var(--muted);font-size:.94rem}.navlinks a:hover{color:var(--green)}
+    .hero{padding:76px 0 86px;display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}.eyebrow{color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.8rem,7vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:14px 0}.hero h1 span{color:var(--green)}.lead{font-size:1.15rem;color:var(--muted);max-width:610px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:650;border:1px solid var(--green)}.primary{background:var(--green);color:white}.secondary{color:var(--green)}.hero-card{background:var(--green);color:white;border-radius:22px;padding:28px;box-shadow:0 18px 45px #174c3c20}.hero-card .initials{font-size:4.2rem;line-height:1;font-weight:800;color:var(--gold)}.hero-card p{color:#e4eee8;margin-bottom:0}.hero-card .small{font-size:.85rem;color:#c8d8cf;margin-top:20px}
+    section{padding:62px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:28px}.section-head h2{font-size:2rem;letter-spacing:-.035em;margin:4px 0}.section-head p{color:var(--muted);margin:0}.about{max-width:760px;color:#4f5b54;font-size:1.08rem}.skills{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.skill{border:1px solid #d9dfd8;background:#fff;border-radius:999px;padding:7px 13px;font-size:.9rem;color:var(--green)}
+    .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;min-height:220px}.project h3{margin:0 0 7px;font-size:1.22rem}.project p{color:var(--muted);margin:0 0 18px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.tag{font-size:.78rem;color:#526158;background:#f1f4ef;padding:4px 9px;border-radius:6px}.project a{color:var(--green);font-weight:650;text-decoration:none;margin-top:16px;align-self:flex-start}.project a:hover{text-decoration:underline}.contactbox{background:#eef1e9;border-radius:18px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contactbox h2{margin:0 0 5px}.contactbox p{margin:0;color:var(--muted)}footer{padding:26px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:700px){.navlinks{gap:12px}.navlinks a{font-size:.84rem}.hero{grid-template-columns:1fr;padding:54px 0 64px;gap:28px}.hero-card{max-width:390px}.projects{grid-template-columns:1fr}.contactbox{align-items:flex-start;flex-direction:column}section{padding:48px 0}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1080px)}.navlinks{gap:9px}.navlinks a{font-size:.78rem}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">LUWAM LEAKE</a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Software Developer</div>
+        <h1>Hello, I'm <span>Luwam.</span></h1>
+        <p class="lead">I enjoy building practical, user-friendly web applications and turning ideas into useful digital experiences. I'm growing my skills through hands-on projects and continuous learning.</p>
+        <div class="actions"><a class="btn primary" href="#projects">View my projects</a><a class="btn secondary" href="https://github.com/luwamleake" target="_blank" rel="noopener">Visit GitHub</a></div>
+      </div>
+      <aside class="hero-card"><div class="initials">LL.</div><h2>Curious. Practical. Always learning.</h2><p>Interested in web development, software engineering and solving real-world problems with technology.</p><div class="small">Based in Addis Ababa, Ethiopia</div></aside>
+    </div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">A little about me</div><h2>About</h2></div>
+      <p class="about">I'm a software developer interested in creating clear, useful web applications. I have worked on frontend projects and have been building my experience with backend development. I enjoy learning new technologies, solving problems and improving my work through practice.</p>
+      <div class="skills" aria-label="Technical skills"><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Next.js</span><span class="skill">Java</span><span class="skill">Go</span><span class="skill">Git &amp; GitHub</span></div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>A few projects I've worked on.</p></div>
+      <div class="projects">
+        <article class="project"><h3>GUZO — Travel Platform</h3><p>An African tourism platform where travelers can explore destinations, discover tours, compare packages and plan trips.</p><div class="tags"><span class="tag">Frontend</span><span class="tag">Tourism</span></div><a href="https://github.com/luwamleake/guzo" target="_blank" rel="noopener">View repository ↗</a></article>
+        <article class="project"><h3>Restaurant Website — Frontend</h3><p>A restaurant-focused frontend project completed as part of the CodeOps Cohort 2026 assessment.</p><div class="tags"><span class="tag">Frontend</span><span class="tag">Web Development</span></div><a href="https://github.com/CodeOps-Cohort-2026/module2-assignment-luwamleake" target="_blank" rel="noopener">View repository ↗</a></article>
+        <article class="project"><h3>Book App</h3><p>A book application project developed as part of my software development practice.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Web Development</span></div><a href="https://github.com/SulemJ/BookAppIBT" target="_blank" rel="noopener">View repository ↗</a></article>
+      </div>
+    </div></section>
+
+    <section id="contact"><div class="wrap"><div class="contactbox"><div><div class="eyebrow">Get in touch</div><h2>Let's connect.</h2><p>I'm open to opportunities to learn, contribute and grow as a developer.</p></div><div class="actions"><a class="btn primary" href="mailto:luwamabebe111@gmail.com">Email me</a><a class="btn secondary" href="https://github.com/luwamleake" target="_blank" rel="noopener">GitHub profile</a></div></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year">2026</span> Luwam Leake</span><span>Designed as a simple developer portfolio.</span></div></footer>
+</body>
+</html>
